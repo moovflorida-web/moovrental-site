@@ -258,3 +258,20 @@ section{padding:72px 0}
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* SMS opt-in form */
+.optin{display:grid;gap:32px;align-items:start}
+.optin-form h3{margin:0 0 16px}
+.fld{margin-bottom:16px}
+.fld label{display:block;font-weight:600;font-size:.95rem;color:var(--deep);margin-bottom:6px}
+.fld .opt{font-weight:400;color:var(--muted)}
+.fld input,.fld textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1.5px solid #b9a5d0;border-radius:var(--r-sm);padding:12px 14px;min-height:50px}
+.fld textarea{min-height:92px;resize:vertical}
+.fld input:focus,.fld textarea:focus,.chk input:focus{outline:3px solid rgba(164,46,255,.35);outline-offset:1px;border-color:var(--purple)}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:var(--r-sm);background:var(--tint);border:1px solid var(--line)}
+.chk input{flex:none;width:22px;height:22px;margin:3px 0 0;accent-color:var(--purple)}
+.chk label{font-size:.88rem;line-height:1.5;color:var(--ink)}
+.chk a{color:var(--deep);font-weight:600}
+.optin-form .fine{font-size:.82rem;color:var(--muted);margin:10px 0 18px}
+.optin-form .btn{width:100%}
+@media(min-width:900px){.optin{grid-template-columns:.9fr 1.1fr;gap:56px}}
