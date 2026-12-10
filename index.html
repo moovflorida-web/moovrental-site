@@ -14,69 +14,222 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://moovrental.com/">
 <meta property="og:image" content="https://moovrental.com/assets/icon-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/assets/fonts/poppins-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/moov.css">
+<script>document.documentElement.className+=' js'</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRental","name":"Moov Rental Car","legalName":"MOOV RENTAL CAR LLC","url":"https://moovrental.com/","telephone":"+13215596969","email":"contato@moovrental.com","image":"https://moovrental.com/assets/img/hero-sedan.webp","logo":"https://moovrental.com/assets/icon-512.png","address":{"@type":"PostalAddress","streetAddress":"8328 Dakota Drive","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32822","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"}],"areaServed":["Orlando, FL","Kissimmee, FL","Clermont, FL","Central Florida"],"sameAs":["https://www.instagram.com/moov_rentalcar"]}</script>
 </head>
 <body>
-<header class="site"><div class="wrap">
-<a href="/" aria-label="Moov Rental Car home"><img src="/assets/logo-white.png" alt="Moov Rental Car" width="180" height="55"></a>
-<nav aria-label="Main"><a href="/#rates">Rates</a><a href="/#contact">Contact</a><a href="/#text-us">Text us</a></nav>
-</div></header>
-<main>
-<div class="hero"><div class="wrap">
-<h1>Your car for the week.<br>Every week.</h1>
-<p class="lead">Moov Rental Car offers weekly car rentals for people who live and work in Orlando. Rent by the week, starting at $200 a week.</p>
-<div class="btns">
-<a class="btn primary" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a>
-<a class="btn ghost" href="tel:+13528327091">Call (352) 832-7091</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+<div class="wrap">
+<a class="brand" href="/" aria-label="Moov Rental Car home"><img src="/assets/logo-white.png" alt="Moov Rental Car" width="560" height="172"></a>
+<nav class="nav" aria-label="Main"><a href="#services">Rentals</a><a href="#fleet">Fleet</a><a href="#about">About</a><a href="#hours">Hours</a><a href="#contact">Contact</a></nav>
+<div class="header-actions">
+<a class="header-phone" href="tel:+13215596969"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(321) 559-6969</a>
+<a class="btn btn-primary btn-sm" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 </div>
+</div>
+<div class="mobile-menu" id="mobile-menu"><div class="wrap"><a href="#services">Rentals</a><a href="#fleet">Fleet</a><a href="#about">About</a><a href="#hours">Hours</a><a href="#contact">Contact</a><a class="btn btn-primary" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a><a class="btn btn-ghost" style="margin-top:10px" href="tel:+13215596969">Call (321) 559-6969</a></div></div>
+</header>
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+<div class="wrap">
+<div>
+<span class="pill"><i></i>Orlando, Florida &middot; Weekly car rentals</span>
+<h1>A reliable car for your week. <em>Every week.</em></h1>
+<p class="lead">Moov Rental Car puts people who live and work in Orlando behind the wheel of a clean, dependable car. Weekly plans start at $200, with no credit check.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a>
+<a class="btn btn-ghost" href="tel:+13215596969"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call or text (321) 559-6969</a>
+</div>
+<p class="hero-note">Office open Mon&ndash;Fri, 8am&ndash;6pm. 24/7 on-call support.</p>
+</div>
+<div class="hero-visual">
+<figure class="hero-photo"><img src="/assets/img/hero-sedan.webp" width="1448" height="1086" alt="Black Nissan Altima sedan from the Moov Rental Car fleet" fetchpriority="high"><figcaption class="hero-tag"><i></i>Fleet example</figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- KEY FACTS -->
+<div class="facts"><div class="wrap"><div class="facts-card reveal">
+<div class="fact"><b>From $200</b><span>per week</span></div>
+<div class="fact"><b>1 week</b><span>minimum rental</span></div>
+<div class="fact"><b>$100</b><span>refundable deposit</span></div>
+<div class="fact"><b>21+</b><span>with a valid license</span></div>
+<div class="fact"><b>No credit check</b><span>to get started</span></div>
+</div></div></div>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Rentals</span><h2>Rentals built around your week</h2><p>Simple terms, a local team, and a car you can count on for work and daily life.</p></div>
+<div class="svc-grid">
+<article class="svc svc-main reveal">
+<span class="badge">Our main plan</span>
+<div class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div>
+<h3>Weekly rentals</h3>
+<p>Keep a car week after week, without the paperwork of a long lease.</p>
+<div class="price"><span>from</span><b>$200</b><small>/ week</small></div>
+<ul class="checks">
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>1-week minimum</li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>$100 refundable deposit</li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>21+ with a valid driver license</li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No credit check</li>
+</ul>
+<a class="btn btn-primary" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve a weekly rental</a>
+</article>
+<div class="svc-side">
+<article class="svc reveal" style="--d:80ms">
+<div class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></svg></div>
+<h3>Monthly rentals</h3>
+<p>Need a car for a month or longer? Ask us about monthly options and we will put a plan together.</p>
+<a class="textlink" href="sms:+13215596969">Text us about monthly</a>
+</article>
+<!-- DAILY RENTALS CARD: hidden until daily rentals are confirmed.
+     To show it, delete the comment markers around the article below and fill in the real terms.
+<article class="svc reveal" style="--d:160ms">
+<div class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 2 2m-5 1 2 2"/></svg></div>
+<h3>Daily rentals</h3>
+<p>DESCRIPTION HERE.</p>
+<a class="textlink" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve</a>
+</article>
+-->
+<article class="svc reveal" style="--d:160ms">
+<div class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21 9 3M17 21 15 3M12 5v3M12 11v3M12 17v3"/></svg></div>
+<h3>For drivers who work</h3>
+<p>Rideshare and delivery driving is allowed. Have questions about insurance? Call or text us before you start and we will walk you through it.</p>
+<a class="textlink" href="tel:+13215596969">Call (321) 559-6969</a>
+</article>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FLEET -->
+<section id="fleet" class="alt">
+<div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Our fleet</span><h2>Cars for work and everyday life</h2><p>These are real cars from our Orlando fleet. Our lineup changes often, so ask us what is available this week.</p></div>
+<div class="fleet-grid">
+<article class="car reveal">
+<div class="car-img"><img src="/assets/img/fleet-sedan.webp" width="1000" height="750" loading="lazy" alt="Silver Ford Fusion Hybrid sedan from the Moov fleet"></div>
+<div class="car-body"><h3>Sedans</h3><p class="pictured">Pictured: Ford Fusion Hybrid. Easy to park and easy on gas, a good fit for commuting.</p>
+<div class="car-price"><span>Weekly rates start at $200</span><a class="textlink" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve</a></div></div>
+</article>
+<article class="car reveal" style="--d:90ms">
+<div class="car-img"><img src="/assets/img/fleet-suv.webp" width="1000" height="750" loading="lazy" alt="Black Chevrolet Tahoe SUV from the Moov fleet"></div>
+<div class="car-body"><h3>SUVs</h3><p class="pictured">Pictured: Chevrolet Tahoe. Extra room for people, gear and errands.</p>
+<div class="car-price"><span>Ask for pricing</span><a class="textlink" href="sms:+13215596969">Text us</a></div></div>
+</article>
+<article class="car reveal" style="--d:180ms">
+<div class="car-img"><img src="/assets/img/fleet-minivan.webp" width="1000" height="750" loading="lazy" alt="Red Chrysler Pacifica minivan from the Moov fleet"></div>
+<div class="car-body"><h3>Minivans</h3><p class="pictured">Pictured: Chrysler Pacifica. Space for the whole crew or a full load.</p>
+<div class="car-price"><span>Ask for pricing</span><a class="textlink" href="sms:+13215596969">Text us</a></div></div>
+</article>
+</div>
+<p class="fine-note reveal">Fleet examples. Photos show real Moov cars; models, availability and rates change. $200/week is our starting weekly rate. Call or text for the exact price of the car you want.</p>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+<div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">How it works</span><h2>Getting on the road is simple</h2></div>
+<ol class="steps">
+<li class="reveal"><div><b>Reserve online or call</b><span>Book on our reservation page, or call or text us if you would rather talk to a person.</span></div></li>
+<li class="reveal" style="--d:90ms"><div><b>Bring your license</b><span>You need to be 21 or older with a valid driver license. No credit check.</span></div></li>
+<li class="reveal" style="--d:180ms"><div><b>Pick up in Orlando</b><span>Collect your car at 8328 Dakota Drive, Orlando, FL 32822.</span></div></li>
+</ol>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="alt">
+<div class="wrap about">
+<div class="reveal">
+<span class="eyebrow">About us</span>
+<h2 class="h2" style="margin-bottom:16px">A local Orlando company, built for locals</h2>
+<p>Moov Rental Car is operated by MOOV RENTAL CAR LLC in Orlando, Florida. We rent cars to people who live and work here: commuters, people between cars, new arrivals, and drivers who need a reliable car for work.</p>
+<p>Rideshare and delivery driving is allowed. Our team is local, we answer our own phones, and we keep our terms short and clear so you always know what to expect.</p>
+<div class="btn-row"><a class="btn btn-primary" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a><a class="btn btn-outline" href="#contact">Contact us</a></div>
+</div>
+<aside class="about-card reveal" style="--d:100ms">
+<img src="/assets/img/symbol-tile.png" width="420" height="426" alt="" loading="lazy">
+<h3>MOOV RENTAL CAR LLC</h3>
+<p>Doing business as Moov Rental Car.</p>
+<ul>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>8328 Dakota Drive, Orlando, FL 32822</span></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 2 2m-5 1 2 2"/></svg><span>Weekly rentals for work and daily life</span></li>
+<li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Local support, 24/7 on call</span></li>
+</ul>
+</aside>
+</div>
+</section>
+
+<!-- HOURS + CONTACT -->
+<section id="hours">
+<div class="wrap two">
+<div class="card reveal">
+<span class="eyebrow">Business hours</span>
+<h3>When you can reach us</h3>
+<div class="status" id="office-status"><i></i><span>Office hours: Monday&ndash;Friday, 8am&ndash;6pm</span></div>
+<div class="hours-row"><span>Office (Monday&ndash;Friday)</span><b>8:00am &ndash; 6:00pm ET</b></div>
+<div class="hours-row" style="border-bottom:0"><span>On-call support</span><b>24/7 by phone or text</b></div>
+<p class="sms-note">All times are Eastern (Orlando). Outside office hours, call or text and our on-call team will help.</p>
+</div>
+<div class="card reveal" id="contact" style="--d:100ms">
+<span class="eyebrow">Contact</span>
+<h3>Talk to a real person</h3>
+<ul class="contact-list">
+<li><span class="ci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><small>Call or text</small><a href="tel:+13215596969">(321) 559-6969</a></div></li>
+<li><span class="ci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><small>Email</small><a href="mailto:contato@moovrental.com">contato@moovrental.com</a></div></li>
+<li><span class="ci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></span><div><small>Instagram</small><a href="https://www.instagram.com/moov_rentalcar" rel="noopener">@moov_rentalcar</a></div></li>
+<li><span class="ci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Pickup location</small><a href="https://www.google.com/maps/search/?api=1&amp;query=8328+Dakota+Drive,+Orlando,+FL+32822" rel="noopener">8328 Dakota Drive, Orlando, FL 32822</a></div></li>
+</ul>
+<div class="btn-row"><a class="btn btn-primary" href="tel:+13215596969">Call now</a><a class="btn btn-outline" href="sms:+13215596969">Send a text</a></div>
+<p class="sms-note">By texting (321) 559-6969 you agree to receive texts from Moov Rental Car about your reservation or rental. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. See the full <a href="#sms-disclosure">SMS disclosure</a>, <a href="/sms-terms/">SMS Terms</a> and <a href="/privacy/">Privacy Policy</a>.</p>
+</div>
+</div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" class="alt">
+<div class="wrap loc">
+<div class="reveal">
+<span class="eyebrow">Location &amp; service area</span>
+<h2 class="h2">Serving Orlando and Central Florida</h2>
+<p style="color:var(--muted)">Pick up your car at our Orlando location. We rent to drivers across the Orlando area.</p>
+<ul class="chips"><li>Orlando</li><li>Kissimmee</li><li>Clermont</li><li>And nearby Central Florida</li></ul>
+<address class="addr">Moov Rental Car<br>8328 Dakota Drive<br>Orlando, FL 32822</address>
+<div class="btn-row"><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=8328+Dakota+Drive,+Orlando,+FL+32822" rel="noopener">Get directions</a></div>
+</div>
+<div class="map reveal" style="--d:100ms"><iframe title="Map to Moov Rental Car, 8328 Dakota Drive, Orlando" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=8328+Dakota+Drive,+Orlando,+FL+32822&amp;z=14&amp;output=embed"></iframe></div>
+</div>
+</section>
+
+<!-- CTA BAND -->
+<div class="band"><div class="wrap">
+<div><h2>Ready to get on the road?</h2><p>Reserve online in a few minutes, or call and talk to our team.</p></div>
+<div class="cta-row"><a class="btn btn-primary" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a><a class="btn btn-ghost" href="tel:+13215596969"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(321) 559-6969</a></div>
 </div></div>
 
-<section id="rates"><div class="wrap">
-<h2>Simple weekly rentals</h2>
-<div class="grid">
-<div class="card"><b>From $200/week</b><span>Weekly plans for work and daily life.</span></div>
-<div class="card"><b>1-week minimum</b><span>Keep the car week after week.</span></div>
-<div class="card"><b>$100 refundable deposit</b><span>Fully refundable.</span></div>
-<div class="card"><b>21+ with a valid license</b><span>No credit check.</span></div>
-<div class="card"><b>24/7 on-call support</b><span>Call us any day. Office open Mon&ndash;Fri, 8am&ndash;6pm.</span></div>
-</div>
-<p style="margin-top:20px">Moov is a local Orlando company. Our weekly rentals fit commuters, people between cars, new arrivals, and drivers who need a reliable car for work. For insurance questions, call or text us and we will walk you through it.</p>
-<div class="btns" style="margin-top:8px"><a class="btn solid" href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a></div>
-</div></section>
-
-<section class="alt" id="text-us"><div class="wrap">
-<div class="sms">
-<h2>Text us at <span style="white-space:nowrap">(321) 559-6969</span></h2>
-<p>Have a question about a reservation or a rental? Send a text to <a href="sms:+13215596969">(321) 559-6969</a> and our team will reply.</p>
-<div class="btns" style="margin-top:14px"><a class="btn primary" href="sms:+13215596969">Text (321) 559-6969</a></div>
-<p class="fine"><strong>SMS program: Moov Rental Car.</strong> By texting (321) 559-6969 you agree to receive text messages from Moov Rental Car (MOOV RENTAL CAR LLC) about your reservation or rental, customer support replies, and reminders. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. Mobile numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing or promotional purposes. See our <a href="/sms-terms/">SMS Terms</a> and <a href="/privacy/">Privacy Policy</a>.</p>
-</div>
-</div></section>
-
-<section id="contact"><div class="wrap">
-<h2>Visit or contact us</h2>
-<div class="info">
-<div><h3>Pickup location</h3><p>Moov Rental Car<br>8328 Dakota Drive<br>Orlando, FL 32822</p></div>
-<div><h3>Call</h3><p><a href="tel:+13528327091">(352) 832-7091</a><br>24/7 on-call support</p></div>
-<div><h3>Office hours</h3><p>Monday&ndash;Friday<br>8am&ndash;6pm (Eastern Time)</p></div>
-<div><h3>Follow us</h3><p><a href="https://www.instagram.com/moov.rentalcar" rel="noopener">instagram.com/moov.rentalcar</a></p></div>
-</div>
-</div></section>
 </main>
-<footer class="site"><div class="wrap">
-<div class="cols">
-<div><img src="/assets/logo-white.png" alt="Moov Rental Car" width="145" height="44">
-<div>8328 Dakota Drive, Orlando, FL 32822<br>Call: <a href="tel:+13528327091">(352) 832-7091</a><br>Text: <a href="sms:+13215596969">(321) 559-6969</a><br>Instagram: <a href="https://www.instagram.com/moov.rentalcar" rel="noopener">instagram.com/moov.rentalcar</a></div></div>
-<div><ul>
-<li><a href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a></li>
-<li><a href="/privacy/">Privacy Policy</a></li>
-<li><a href="/sms-terms/">SMS Terms</a></li>
-</ul></div>
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><img src="/assets/logo-white.png" alt="Moov Rental Car" width="560" height="172" loading="lazy"><p>Weekly car rentals for people who live and work in Orlando, Florida. Operated by MOOV RENTAL CAR LLC.</p></div>
+<div><h4>Explore</h4><ul><li><a href="/#services">Rentals</a></li><li><a href="/#fleet">Fleet</a></li><li><a href="/#about">About us</a></li><li><a href="/#hours">Hours</a></li><li><a href="/#contact">Contact</a></li><li><a href="https://rentfy.app/rent/moovrentalcar" rel="noopener">Reserve now</a></li></ul></div>
+<div><h4>Contact</h4><ul><li>8328 Dakota Drive<br>Orlando, FL 32822</li><li>Call or text: <a href="tel:+13215596969">(321) 559-6969</a></li><li><a href="mailto:contato@moovrental.com">contato@moovrental.com</a></li><li>Instagram: <a href="https://www.instagram.com/moov_rentalcar" rel="noopener">@moov_rentalcar</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/sms-terms/">SMS Terms</a></li></ul></div>
 </div>
+<div class="sms-cta" id="sms-disclosure"><p><strong>SMS program: Moov Rental Car.</strong> By texting (321) 559-6969 you agree to receive text messages from Moov Rental Car (MOOV RENTAL CAR LLC) about your reservation or rental, customer support replies, and reminders. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. Mobile numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing or promotional purposes. See our <a href="/sms-terms/">SMS Terms</a> and <a href="/privacy/">Privacy Policy</a>.</p></div>
 <div class="legal">&copy; 2026 MOOV RENTAL CAR LLC, a Florida limited liability company, doing business as Moov Rental Car. All rights reserved.</div>
-</div></footer>
+</div>
+</footer>
+<script src="/assets/js/moov.js" defer></script>
 </body>
 </html>
