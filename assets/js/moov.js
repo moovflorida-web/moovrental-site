@@ -32,4 +32,15 @@
       s.querySelector('span').textContent = open ? 'Office open now' : 'Office closed right now. On-call support is available 24/7.';
     } catch (e) {}
   }
+  var of = d.getElementById('sms-optin-form');
+  if (of) {
+    var ph = d.getElementById('of-phone'), em = d.getElementById('of-email'), cb = d.getElementById('of-consent');
+    function check() {
+      var p = ph.value.trim(), e = em.value.trim();
+      ph.setCustomValidity(cb.checked && !p ? 'Enter your mobile number to receive text messages.' : (!p && !e ? 'Enter a mobile number or an email.' : ''));
+      em.setCustomValidity(!p && !e ? 'Enter a mobile number or an email.' : '');
+    }
+    [ph, em, cb].forEach(function (el) { el.addEventListener('input', check); el.addEventListener('change', check); });
+    check();
+  }
 })();
